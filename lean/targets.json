@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-150420-E2D4-InfinitelyManySquarefreeCommonSigmaTotientPairs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1b4da0070755799a4ba9dce01370521780b7c185d0dfd04fb9226d74caf5f12e",
+      "source": {
+        "revision": "6a9bcf2f9c06b5367d8a2c50668560128ac3a487",
+        "path": "README.md",
+        "sha256": "cb12ab085689a6f57cbdc8da21367141e4291d774f02cfeb90e9dc799e9b8ab4",
+        "authors": [
+          "Kevin Ford",
+          "Florian Luca",
+          "Carl Pomerance"
+        ],
+        "locator": "§5(3), PDF p.11",
+        "prior_credit": "Ford, Luca, and Pomerance ask the squarefree question in Section 5, item (3). Theorem 1 in the same paper proves infinitude of common values for unrestricted inputs."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $\\varphi(n)$ be the number of integers $k$ with $1\\le k\\le n$ and $\\gcd(k,n)=1$. Let $\\sigma(n)$ be the sum of the positive divisors of $n$. A positive integer is squarefree if no square of a prime divides it.\n\nAre there infinitely many ordered pairs $(a,b)$ of positive squarefree integers with $\\varphi(a)=\\sigma(b)$?",
+          "title": "Are there infinitely many squarefree pairs with equal Euler totient and divisor sum?",
+          "value": "The Lean statement fixes the ordered solution set with positive, squarefree entries on both sides and makes its infinitude a precise formalization target."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，设 $\\varphi(n)$ 为满足 $1\\le k\\le n$ 且 $\\gcd(k,n)=1$ 的整数 $k$ 的个数。设 $\\sigma(n)$ 为 $n$ 的所有正因子之和。若一个正整数不被任何素数的平方整除，就称它为平方自由整数。\n\n是否有无穷多个由平方自由的正整数组成的有序对 $(a,b)$，满足 $\\varphi(a)=\\sigma(b)$？",
+          "title": "欧拉函数值等于因子和的平方自由整数对是否有无穷多组？",
+          "value": "Lean 声明明确给出解的有序对集合，要求两项均为平方自由的正整数，并把该集合的无穷性固定为形式化目标。"
+        }
+      }
+    }
+  }
 }
